@@ -1,0 +1,3 @@
+[workspace]
+members = ["quic-xdp", "quic-xdp-ebpf"]
+resolver = "2"
